@@ -39,3 +39,9 @@ Welcome to the URL-Link wiki!
 [SAP Build Work Zone](https://blogs.sap.com/2023/05/23/deep-dive-into-sap-build-work-zone/)
 
 [RAP - Entity Manipulation Language](https://www.linkedin.com/pulse/enhance-your-abap-rap-development-entity-manipulation-tiwari/)
+
+[UI5-Load Data from a Excel File in UI5 and display the data in a Table with this Open Source Component](https://community.sap.com/t5/technology-blogs-by-members/load-data-from-a-excel-file-in-ui5-and-display-the-data-in-a-table-with/ba-p/13552136)
+
+[Mobile App - Making your Mobile's App Data Available Offline](https://www.youtube.com/watch?v=DyLQXl4TMwY)
+
+[SAP Fiori Elements for OData V4 Knowledge Resources](https://community.sap.com/t5/technology-blogs-by-sap/sap-fiori-elements-for-odata-v4-knowledge-resources/ba-p/13554974)
