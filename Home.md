@@ -31,3 +31,9 @@ Welcome to the URL-Link wiki!
 [RAP Workshop](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/README.md)
 
 [How to create like SM30 in RAP](https://www.zapyard.com/how-to-create-sm30-like-table-maintenance-t-code-in-sap-rap-part-1/)
+
+[Side effect in RAP](https://community.sap.com/t5/technology-blogs-by-sap/how-to-use-side-effects-in-rap/ba-p/13555347)
+
+[RAP FAQ](https://blogs.sap.com/2020/10/16/abap-restful-application-programming-model-faq/)
+
+[SAP Build Work Zone](https://blogs.sap.com/2023/05/23/deep-dive-into-sap-build-work-zone/)
