@@ -11,3 +11,23 @@ Welcome to the URL-Link wiki!
 [ABAP 7.40 Quick Guide](https://community.sap.com/t5/technology-blogs-by-members/abap-7-40-quick-reference/ba-p/13287523)
 
 [Tips for Migrating very old Fiori Apps to BTP Cloud Foundry](https://community.sap.com/t5/technology-blogs-by-members/my-tips-for-migrating-very-old-fiori-apps-to-btp-cloud-foundry/ba-p/13765300)
+
+[SAP FIORI Tools - Including to Migrate FIORI apps to BAS](https://help.sap.com/docs/SAP_FIORI_tools/17d50220bcd848aa854c9c182d65b699/70d41f3ee29d453a90efab3ce025d450.html?locale=en-US)
+
+[Migrate SAP Fiori projects from SAP Web IDE to SAP Business Application Studio](https://community.sap.com/t5/technology-blogs-by-sap/migrate-sap-fiori-projects-from-sap-web-ide-to-sap-business-application/ba-p/13544987)
+
+[Migrate SAP Fiori Application to Business Application Studio](https://community.sap.com/t5/technology-blogs-by-members/migrate-sap-fiori-application-to-business-application-studio/ba-p/13528598)
+
+[FIORI Upgrade](https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/sap-fiori-for-sap-s-4hana-upgrade-faster-more-use-cases-for-launchpad/ba-p/13755544)
+
+[MRP FIORI App](https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/further-evolution-of-mrp-apps-quot-monitor-material-coverage-quot/ba-p/13731273)
+
+[PDF Download in SAP UI5 App](https://community.sap.com/t5/technology-blogs-by-members/pdf-download-in-sap-ui5-application/ba-p/13574901)
+
+[copy, paste in fiori table](https://community.sap.com/t5/technology-blogs-by-sap/sapui5-tables-maximizing-efficiency-through-advanced-copy-amp-paste/ba-p/13723158)
+
+[Upload file in RAP](https://community.sap.com/t5/technology-blogs-by-sap/streams-in-rap-uploading-pdf-excel-and-other-files-in-rap-application/ba-p/13526891)
+
+[RAP Workshop](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/README.md)
+
+[How to create like SM30 in RAP](https://www.zapyard.com/how-to-create-sm30-like-table-maintenance-t-code-in-sap-rap-part-1/)
