@@ -37,3 +37,5 @@ Welcome to the URL-Link wiki!
 [RAP FAQ](https://blogs.sap.com/2020/10/16/abap-restful-application-programming-model-faq/)
 
 [SAP Build Work Zone](https://blogs.sap.com/2023/05/23/deep-dive-into-sap-build-work-zone/)
+
+[RAP - Entity Manipulation Language](https://www.linkedin.com/pulse/enhance-your-abap-rap-development-entity-manipulation-tiwari/)
